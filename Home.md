@@ -1,1 +1,3 @@
-Welcome to the jsearchgen wiki!
+# jsearchgen wiki
+
+## [Components section](Components)
