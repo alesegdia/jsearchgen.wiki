@@ -32,7 +32,7 @@
 
 * MultiObjectiveFitnessSolver: computes all separated fitnesses
 * FitnessCombinator: combine all fitnesses in one
-	* Parametrized: A * fa + B * fb + ... + N * fn
+	* Parametrized: `A * fa + B * fb + ... + N * fn`
 	* AdaptativeParametrized: decreases last selected best fitness and increases others
 
 More complex ways of fitness computation can be made.
