@@ -47,4 +47,5 @@ More complex ways of fitness computation can be made.
 **TODO:** *room condensation*
 
 * Other possible fitnesses
+
         * Shape: vertical/horizontal
