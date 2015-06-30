@@ -39,7 +39,7 @@ More complex ways of fitness computation can be made.
 
 ### Computation
 
-* FloydWarshall: main path length
+* FloydWarshall: Main path length
 * FloodFillGraphMatrix
         * Alternative path branching
         * Alternative path length
@@ -47,5 +47,4 @@ More complex ways of fitness computation can be made.
 **TODO:** *room condensation*
 
 * Other possible fitnesses
-
         * Shape: vertical/horizontal
